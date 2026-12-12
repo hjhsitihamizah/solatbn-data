@@ -1,0 +1,14 @@
+{
+  "min_version": "1.0",
+  "latest_version": "1.0",
+  "update_message": {
+    "title": "New version available",
+    "body": "Update SolatBN to get the latest features and fixes."
+  },
+  "force_message": {
+    "title": "Please update SolatBN",
+    "body": "This version is no longer supported. Update to keep your prayer times accurate."
+  },
+  "app_store_url": "https://apps.apple.com/app/idYOUR_APP_ID",
+  "timetable_file": "times-2026.json"
+}
